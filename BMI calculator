@@ -1,0 +1,33 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+
+ double userBMI; 
+ int userHeight, userWeight; 
+ const double UNDERWEIGHT = 18.5; 
+ const double OPTIMAL = 25.0;
+ const double OVERWEIGHT = 30.0;
+
+ cout << "Enter body weight in pounds: " << endl; 
+ cin >> userWeight; 
+ cout << "Enter height in inches: " << endl; 
+ cin >> userHeight; 
+
+ userBMI = (userWeight * 703)/(pow(userHeight,2)); 
+
+ if (userBMI < UNDERWEIGHT) {
+  cout << "With a BMI of " << userBMI << " You are underweight. " << endl; 
+ }
+ else if (userBMI < OPTIMAL) {
+  cout << "With a BMI of " << userBMI << " You are optimal. " << endl; 
+ }
+ else if (userBMI < OVERWEIGHT) {
+  cout << "With a BMI of " << userBMI << " You are overweight. " << endl; 
+ }
+ else {
+  cout << "With a BMI of " << userBMI << " You are obese. " << endl; 
+ }
+ return 0;
+}
